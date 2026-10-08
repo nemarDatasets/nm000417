@@ -1,0 +1,34 @@
+# KU Leuven Video-EEG, Zenodo 10512414 (private BIDS copy with stimuli)
+
+**PRIVATE dataset: not for redistribution, not to be published.** Private storage copy held by the NEMAR operators for their own research; not redistributed and not to be published. Uploaded to NEMAR as a PRIVATE dataset with no publication request. Decision: B. Aristimunha, 2026-10-08.
+
+## What participants saw
+
+19 participants, 13 muted single-shot YouTube videos (one person dancing, miming, doing acrobatics or magic; 63 min); 9 of them also a 24-min muted Mr. Bean episode excerpt. BioSemi 64 EEG + 4 EOG, 2048 Hz.
+
+## Source
+
+Converted from the released EEGLAB segments (CC BY 4.0), which the authors had already cut to the video segment with a photodiode (sample 0 = first frame). One task per video: `task-<video id>` (e.g. `task-01Dance1`, `task-MrBean`).
+
+## Stimuli
+
+14 of 14 listed stimuli are present in `stimuli/` (confidence: verified 14; kind: recut-from-source 14). Per-file provenance, cut points, checks and sha256: `stimuli/stimuli.tsv` (columns described in `stimuli/stimuli.json`).
+
+Cut by us from the YouTube uploads at the deposit's start/end times (30 fps, 1920x1080 letterbox, no audio), each checked against the authors' per-frame features. Mr. Bean: the deposit's start (39.77 s) is 4.00 s late; the cut starts at 35.77 s (the deposit-start variant is not included).
+
+## Events
+
+One `video` row per recording: onset 0, duration = min(recording, segment), `stim_file`, `stim_onset_s` 0.
+
+## Derivatives
+
+`derivatives/video-features/authors-objectflow/`: the authors' Object Flow features (symlinks).
+
+## Access, rights and licences (PRIVATE)
+
+- **Access:** PRIVATE. Private storage copy held by the NEMAR operators for their own research; not redistributed and not to be published. Uploaded to NEMAR as a PRIVATE dataset with no publication request. Decision: B. Aristimunha, 2026-10-08.
+- **Neural recordings:** source deposit Zenodo 10512414 (KU Leuven Video-EEG); paper doi:10.1088/1741-2552/ad2333; licence: CC-BY-4.0. Cite the source deposit(s) in `dataset_description.json` SourceDatasets.
+- **stimuli/:** copies of the YouTube videos named in the Zenodo record (single-shot clips, Mr. Bean episode excerpt): third-party copyrighted videos. They are obtained privately and included here for private research only; they are NOT covered by the recordings' licence and must not be redistributed. Per-file source, cut points, checks and sha256 are in `stimuli/stimuli.tsv` (columns described in `stimuli/stimuli.json`).
+- **sourcedata/:** files from the source deposit as built (see the Source section); same licence as the source.
+- **derivatives/video-features/** (if present): embeddings computed from the stimulus files; private for the same reason.
+- A public release, if ever made, would ship stimulus identifiers and cut points only (stimuli/stimuli.tsv without media files), and would need Bruno Aristimunha's review.

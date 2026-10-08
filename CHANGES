@@ -1,0 +1,6 @@
+1.0.0-private 2026-10-08
+  - Private NEMAR deposit (no publication request): README access/rights section and dataset_description Name/License rewritten; data files unchanged.
+
+1.0.0-private 2026-10-08
+  - private BIDS copy built by vbids for NeuralBench (not for release)
+  - converted from the EEGLAB segments (Zenodo 10512414) with mne-bids to BrainVision; channels renamed BioSemi A1..B32 -> 10-20 (biosemi64), EXG1-4 = EOG, README bad channels in channels.tsv (as NeuralFetch Yao2024Identifying); one recording per subject and video: task-<video id>

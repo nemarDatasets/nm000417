@@ -1,0 +1,12 @@
+{
+  "stim_file": {
+    "Description": "Presented stimulus, relative to stimuli/ (see stimuli/stimuli.tsv); n/a for rows that are not stimulus presentations or whose stimulus is not available."
+  },
+  "stim_onset_s": {
+    "Description": "Time into stim_file at the onset of this row (0 for a presentation that starts at the first frame).",
+    "Units": "s"
+  },
+  "stim_id": {
+    "Description": "Stimulus identifier (stimuli/stimuli.tsv)."
+  }
+}

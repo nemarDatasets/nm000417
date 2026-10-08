@@ -1,0 +1,35 @@
+{
+  "Name": "KU Leuven Video-EEG [PRIVATE copy with stimuli, not for redistribution]",
+  "DatasetType": "raw",
+  "License": "PRIVATE, not for redistribution and not to be published. Neural data: licence of the source deposit (CC-BY-4.0; see SourceDatasets). stimuli/ and derivatives/video-features/: third-party copyrighted works (and features computed from them) included for private research only; not covered by any licence here.",
+  "Authors": [
+    "Yuanyuan Yao",
+    "Axel Stebner",
+    "Tinne Tuytelaars",
+    "Simon Geirnaert",
+    "Alexander Bertrand"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.10512414"
+    },
+    {
+      "DOI": "10.1088/1741-2552/ad2333"
+    }
+  ],
+  "HowToAcknowledge": "Cite the source dataset(s) in SourceDatasets.",
+  "BIDSVersion": "1.10.0",
+  "GeneratedBy": [
+    {
+      "Name": "vbids (NeuralBench video BIDS export)",
+      "Version": "runtime=fd211aeb (fork/consolidated 3883b58f + feat/video-leads dc0d12e0 + feat/video-e2m cf9afdc7) vbids=f53b993f",
+      "Description": "Private BIDS copy with stimuli; raw files of BIDS sources are symlinks.",
+      "CodeURL": "https://github.com/bruAristimunha/neuroai-private/tree/feat/video-bids/experiments/video_bids"
+    },
+    {
+      "Name": "vnemar (private NEMAR staging)",
+      "Description": "Dereferenced copy of the private BIDS build; README, dataset_description and CHANGES rewritten for a private NEMAR deposit. Data files unchanged."
+    }
+  ],
+  "vnemar_original_License": "CC-BY-4.0 (EEG); videos third-party"
+}
