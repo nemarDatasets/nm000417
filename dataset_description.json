@@ -1,5 +1,5 @@
 {
-  "Name": "KU Leuven Video-EEG",
+  "Name": "KU Leuven Video-EEG: Natural Single-Shot Video Watching EEG",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
@@ -32,5 +32,5 @@
     "https://doi.org/10.1088/1741-2552/ad2333",
     "https://doi.org/10.5281/zenodo.10512414"
   ],
-  "Version": "1.0.2"
+  "Version": "1.0.3"
 }

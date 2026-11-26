@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "enriched",
-  "title": "KU Leuven Video-EEG",
+  "title": "KU Leuven Video-EEG: Natural Single-Shot Video Watching EEG",
   "description": "This dataset contains 64-channel EEG and 4 EOG recordings (BioSemi, 2048 Hz) from 19 participants who watched 13 muted single-shot YouTube videos (dance, miming, acrobatics, magic; 63 minutes in total). Nine of the participants also watched a 24-minute muted Mr. Bean excerpt. It supports research on temporal correlations between natural video stimuli and EEG. This is a neural-only BIDS conversion in which third-party stimulus videos and derived video features have been removed.",
   "methods_description": "EEG was recorded with a BioSemi system (64 EEG channels plus 4 EOG channels) at 2048 Hz while participants watched muted videos. Recordings were aligned to the first video frame using a photodiode. They were converted from EEGLAB segments into BIDS BrainVision format with one task per video.",
   "license": "CC-BY-4.0",

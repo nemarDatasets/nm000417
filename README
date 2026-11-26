@@ -1,4 +1,4 @@
-# KU Leuven Video-EEG
+# KU Leuven Video-EEG: Natural Single-Shot Video Watching EEG
 
 Neural-only open BIDS release; third-party copyrighted stimulus videos (`stimuli/*.mp4`/`*.avi`) and derived video features (`derivatives/video-features/`) were removed prior to public release on NEMAR.
 
