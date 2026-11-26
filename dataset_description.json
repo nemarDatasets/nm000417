@@ -1,7 +1,7 @@
 {
-  "Name": "KU Leuven Video-EEG [PRIVATE copy with stimuli, not for redistribution]",
+  "Name": "KU Leuven Video-EEG",
   "DatasetType": "raw",
-  "License": "PRIVATE, not for redistribution and not to be published. Neural data: licence of the source deposit (CC-BY-4.0; see SourceDatasets). stimuli/ and derivatives/video-features/: third-party copyrighted works (and features computed from them) included for private research only; not covered by any licence here.",
+  "License": "CC-BY-4.0",
   "Authors": [
     "Yuanyuan Yao",
     "Axel Stebner",
@@ -21,22 +21,16 @@
   "BIDSVersion": "1.10.0",
   "GeneratedBy": [
     {
-      "Name": "vbids (NeuralBench video BIDS export)",
-      "Version": "runtime=fd211aeb (fork/consolidated 3883b58f + feat/video-leads dc0d12e0 + feat/video-e2m cf9afdc7) vbids=f53b993f",
-      "Description": "Private BIDS copy with stimuli; raw files of BIDS sources are symlinks.",
-      "CodeURL": "https://github.com/bruAristimunha/neuroai-private/tree/feat/video-bids/experiments/video_bids"
-    },
-    {
-      "Name": "vnemar (private NEMAR staging)",
-      "Description": "Dereferenced copy of the private BIDS build; README, dataset_description and CHANGES rewritten for a private NEMAR deposit. Data files unchanged."
+      "Name": "NEMAR BIDS curation",
+      "Description": "Neural-only open BIDS conversion from Zenodo 10512414 (CC-BY-4.0); third-party stimulus videos and derived video features omitted prior to public release."
     }
   ],
-  "vnemar_original_License": "CC-BY-4.0 (EEG); videos third-party",
   "EthicsApprovals": [
     "The study was approved by the KU Leuven Social and Societal Ethics Committee, and before participating, all participants provided their informed consent by signing a consent form. (Yao et al. 2024, J. Neural Eng.)"
   ],
   "ReferencesAndLinks": [
-    "https://doi.org/10.1088/1741-2552/ad2333"
+    "https://doi.org/10.1088/1741-2552/ad2333",
+    "https://doi.org/10.5281/zenodo.10512414"
   ],
-  "Version": "1.0.1"
+  "Version": "1.0.2"
 }

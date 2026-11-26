@@ -1,10 +1,10 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "KU Leuven Video-EEG [PRIVATE copy with stimuli, not for redistribution]",
-  "description": "A private BIDS-formatted copy of the KU Leuven Video-EEG dataset, in which 19 participants watched muted single-shot YouTube videos (13 clips of dancing, miming, acrobatics or magic, 63 min in total) and, for 9 of them, a 24-minute Mr. Bean excerpt. EEG was recorded with a 64-channel BioSemi system plus 4 EOG channels at 2048 Hz. Recordings were segmented to video onset using a photodiode and are paired with the cut stimulus videos and the authors' Object Flow features.",
-  "methods_description": "Participants watched muted natural videos while 64-channel EEG plus 4 EOG channels were recorded at 2048 Hz with a BioSemi system. A photodiode marked the first video frame, and the released EEGLAB segments were converted to BIDS with one task per video. Stimuli were re-cut from the YouTube sources at the deposit's start and end times (30 fps, 1920x1080, no audio).",
-  "license": "PRIVATE, not for redistribution and not to be published. Neural data: licence of the source deposit (CC-BY-4.0; see SourceDatasets). stimuli/ and derivatives/video-features/: third-party copyrighted works (and features computed from them) included for private research only; not covered by any licence here.",
+  "title": "KU Leuven Video-EEG",
+  "description": "Neural-only open BIDS release (CC-BY-4.0) of the KU Leuven Video-EEG dataset, in which 19 participants watched muted single-shot YouTube videos (13 clips of dancing, miming, acrobatics, or magic; 63 min total) and, for 9 participants, a 24-minute Mr. Bean excerpt. EEG was recorded with a 64-channel BioSemi system plus 4 EOG channels at 2048 Hz and segmented to video onset using a photodiode. Third-party copyrighted stimulus videos and derived video features were omitted prior to public release on NEMAR.",
+  "methods_description": "Participants watched muted natural videos while 64-channel EEG plus 4 EOG channels were recorded at 2048 Hz with a BioSemi system. A photodiode marked the first video frame, and the released EEGLAB segments (Zenodo 10512414, CC-BY-4.0) were converted to BIDS BrainVision format with one task per video.",
+  "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
     "Yuanyuan Yao": {
@@ -113,8 +113,6 @@
   "formats": [
     ".eeg",
     ".json",
-    ".mp4",
-    ".npy",
     ".tsv",
     ".vhdr",
     ".vmrk",

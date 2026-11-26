@@ -1,4 +1,0 @@
-{
-  "Description": "Authors' per-frame Object Flow features (Google Drive link in Zenodo 10512414): 30 Hz, 17 columns = 8 optical-flow orientation histogram bins, 5 object-flow statistics, 4 bounding-box values; file prefix = video number (Mr = Mr Bean).",
-  "SamplingFrequency": 30.0
-}

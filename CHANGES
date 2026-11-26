@@ -1,3 +1,9 @@
+1.0.2 2026-11-26
+  - Prepared neural-only open BIDS release (CC-BY-4.0) for public NEMAR release.
+  - Removed third-party copyrighted stimulus videos (stimuli/*.mp4) and derivatives/video-features/.
+  - Updated all 256 *_events.tsv files to set stim_file=n/a while preserving stim_id and timing; updated stimuli/stimuli.tsv metadata accordingly.
+  - Cleaned Name, License (CC-BY-4.0), GeneratedBy, README, and .nemar/metadata.json.
+
 1.0.1 2026-11-26
   - Enriched dataset_description.json with verified verbatim EthicsApprovals from primary paper (doi:10.1088/1741-2552/ad2333); deposit remains private.
 

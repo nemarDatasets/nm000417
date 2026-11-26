@@ -1,34 +1,23 @@
-# KU Leuven Video-EEG, Zenodo 10512414 (private BIDS copy with stimuli)
+# KU Leuven Video-EEG
 
-**PRIVATE dataset: not for redistribution, not to be published.** Private storage copy held by the NEMAR operators for their own research; not redistributed and not to be published. Uploaded to NEMAR as a PRIVATE dataset with no publication request. Decision: B. Aristimunha, 2026-10-08.
+Neural-only open BIDS release; third-party copyrighted stimulus videos (`stimuli/*.mp4`/`*.avi`) and derived video features (`derivatives/video-features/`) were removed prior to public release on NEMAR.
 
-## What participants saw
+## Overview
 
-19 participants, 13 muted single-shot YouTube videos (one person dancing, miming, doing acrobatics or magic; 63 min); 9 of them also a 24-min muted Mr. Bean episode excerpt. BioSemi 64 EEG + 4 EOG, 2048 Hz.
+64-channel EEG plus 4 EOG channels (BioSemi, 2048 Hz) from 19 participants watching 13 muted single-shot YouTube videos (dancing, miming, acrobatics, or magic; 63 min total), plus a 24-minute muted *Mr. Bean* excerpt for 9 participants.
 
-## Source
+## Source & Paper
 
-Converted from the released EEGLAB segments (CC BY 4.0), which the authors had already cut to the video segment with a photodiode (sample 0 = first frame). One task per video: `task-<video id>` (e.g. `task-01Dance1`, `task-MrBean`).
+- **Primary paper:** Yao, Y., Stebner, A., Tuytelaars, T., Geirnaert, S., & Bertrand, A. (2024). Identifying temporal correlations between natural single-shot videos and EEG signals. *Journal of Neural Engineering*, 21(1), 016018. DOI: [10.1088/1741-2552/ad2333](https://doi.org/10.1088/1741-2552/ad2333)
+- **Source deposit:** Zenodo [10.5281/zenodo.10512414](https://doi.org/10.5281/zenodo.10512414) (CC-BY-4.0).
+- **Conversion:** Converted from the released EEGLAB segments (already aligned to first video frame via photodiode) into BIDS BrainVision format with one task per video (`task-<video id>`, e.g., `task-01Dance1`, `task-MrBean`).
 
-## Stimuli
+## Stimuli & Events
 
-14 of 14 listed stimuli are present in `stimuli/` (confidence: verified 14; kind: recut-from-source 14). Per-file provenance, cut points, checks and sha256: `stimuli/stimuli.tsv` (columns described in `stimuli/stimuli.json`).
+- Third-party copyrighted stimulus videos (`stimuli/*.mp4`) and derived video features (`derivatives/video-features/`) are omitted from this public NEMAR release.
+- Stimulus provenance metadata (YouTube IDs, cut points, duration, frame rate, and checksums) are retained in `stimuli/stimuli.tsv` (columns documented in `stimuli/stimuli.json`).
+- Each `*_events.tsv` contains one `video` row per recording (`onset=0`, `stim_file=n/a`, `stim_onset_s=0`, and `stim_id` referencing `stimuli/stimuli.tsv`).
 
-Cut by us from the YouTube uploads at the deposit's start/end times (30 fps, 1920x1080 letterbox, no audio), each checked against the authors' per-frame features. Mr. Bean: the deposit's start (39.77 s) is 4.00 s late; the cut starts at 35.77 s (the deposit-start variant is not included).
+## License
 
-## Events
-
-One `video` row per recording: onset 0, duration = min(recording, segment), `stim_file`, `stim_onset_s` 0.
-
-## Derivatives
-
-`derivatives/video-features/authors-objectflow/`: the authors' Object Flow features (symlinks).
-
-## Access, rights and licences (PRIVATE)
-
-- **Access:** PRIVATE. Private storage copy held by the NEMAR operators for their own research; not redistributed and not to be published. Uploaded to NEMAR as a PRIVATE dataset with no publication request. Decision: B. Aristimunha, 2026-10-08.
-- **Neural recordings:** source deposit Zenodo 10512414 (KU Leuven Video-EEG); paper doi:10.1088/1741-2552/ad2333; licence: CC-BY-4.0. Cite the source deposit(s) in `dataset_description.json` SourceDatasets.
-- **stimuli/:** copies of the YouTube videos named in the Zenodo record (single-shot clips, Mr. Bean episode excerpt): third-party copyrighted videos. They are obtained privately and included here for private research only; they are NOT covered by the recordings' licence and must not be redistributed. Per-file source, cut points, checks and sha256 are in `stimuli/stimuli.tsv` (columns described in `stimuli/stimuli.json`).
-- **sourcedata/:** files from the source deposit as built (see the Source section); same licence as the source.
-- **derivatives/video-features/** (if present): embeddings computed from the stimulus files; private for the same reason.
-- A public release, if ever made, would ship stimulus identifiers and cut points only (stimuli/stimuli.tsv without media files), and would need Bruno Aristimunha's review.
+- **License:** CC-BY-4.0 (matching the upstream Zenodo 10512414 neural data deposit). Please cite the primary paper and source deposit listed in `dataset_description.json`.
