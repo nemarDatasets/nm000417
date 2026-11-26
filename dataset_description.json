@@ -31,5 +31,12 @@
       "Description": "Dereferenced copy of the private BIDS build; README, dataset_description and CHANGES rewritten for a private NEMAR deposit. Data files unchanged."
     }
   ],
-  "vnemar_original_License": "CC-BY-4.0 (EEG); videos third-party"
+  "vnemar_original_License": "CC-BY-4.0 (EEG); videos third-party",
+  "EthicsApprovals": [
+    "The study was approved by the KU Leuven Social and Societal Ethics Committee, and before participating, all participants provided their informed consent by signing a consent form. (Yao et al. 2024, J. Neural Eng.)"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1088/1741-2552/ad2333"
+  ],
+  "Version": "1.0.1"
 }

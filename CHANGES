@@ -1,3 +1,6 @@
+1.0.1 2026-11-26
+  - Enriched dataset_description.json with verified verbatim EthicsApprovals from primary paper (doi:10.1088/1741-2552/ad2333); deposit remains private.
+
 1.0.0-private 2026-10-08
   - Private NEMAR deposit (no publication request): README access/rights section and dataset_description Name/License rewritten; data files unchanged.
 
