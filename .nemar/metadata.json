@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "KU Leuven Video-EEG [PRIVATE copy with stimuli, not for redistribution]",
+  "description": "A private BIDS-formatted copy of the KU Leuven Video-EEG dataset, in which 19 participants watched muted single-shot YouTube videos (13 clips of dancing, miming, acrobatics or magic, 63 min in total) and, for 9 of them, a 24-minute Mr. Bean excerpt. EEG was recorded with a 64-channel BioSemi system plus 4 EOG channels at 2048 Hz. Recordings were segmented to video onset using a photodiode and are paired with the cut stimulus videos and the authors' Object Flow features.",
+  "methods_description": "Participants watched muted natural videos while 64-channel EEG plus 4 EOG channels were recorded at 2048 Hz with a BioSemi system. A photodiode marked the first video frame, and the released EEGLAB segments were converted to BIDS with one task per video. Stimuli were re-cut from the YouTube sources at the deposit's start and end times (30 fps, 1920x1080, no audio).",
+  "license": "PRIVATE, not for redistribution and not to be published. Neural data: licence of the source deposit (CC-BY-4.0; see SourceDatasets). stimuli/ and derivatives/video-features/: third-party copyrighted works (and features computed from them) included for private research only; not covered by any licence here.",
+  "dataset_type": "raw",
   "authors": {
     "Yuanyuan Yao": {
       "orcid": "0000-0002-4307-8137",
@@ -53,6 +58,28 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "natural video stimuli"
+    },
+    {
+      "term": "video-EEG encoding and decoding"
+    },
+    {
+      "term": "visual perception"
+    },
+    {
+      "term": "Mr. Bean"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.10512414",
@@ -75,14 +102,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "KU Leuven Video-EEG [PRIVATE copy with stimuli, not for redistribution]",
-  "license": "PRIVATE, not for redistribution and not to be published. Neural data: licence of the source deposit (CC-BY-4.0; see SourceDatasets). stimuli/ and derivatives/video-features/: third-party copyrighted works (and features computed from them) included for private research only; not covered by any licence here.",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "46.08 GB (541 files)"
   ],
@@ -93,31 +117,8 @@
     ".npy",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "A private BIDS-formatted copy of the KU Leuven Video-EEG dataset, in which 19 participants watched 13 muted single-shot YouTube videos (dancing, miming, acrobatics, magic) and, for 9 of them, a muted Mr. Bean excerpt. EEG was recorded with a 64-channel BioSemi system plus 4 EOG channels at 2048 Hz, with segments aligned to video onset via a photodiode. The copy includes the stimulus videos recut from the source and the authors' Object Flow video features.",
-  "methods_description": "EEG was recorded with a BioSemi system (64 EEG channels + 4 EOG, 2048 Hz) while participants viewed muted videos. Released EEGLAB segments, already cut to the video using a photodiode, were converted to BIDS with one task per video. Stimuli were recut from the YouTube uploads at the deposit's start/end times (30 fps, 1920x1080, no audio) and checked against the authors' per-frame features.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "video stimuli"
-    },
-    {
-      "term": "naturalistic stimuli"
-    },
-    {
-      "term": "visual perception"
-    },
-    {
-      "term": "encoding-decoding"
-    }
-  ],
-  "source_hash": "d6b70e5d2f5513bfd542b6c8792dcf52c8551d45b427abf6e14f6449148ba33d"
+  "source_hash": "1fb81dea07ebca60504a808585d0ba4962b81f1be5e20af993f21bdaf05cd665"
 }
