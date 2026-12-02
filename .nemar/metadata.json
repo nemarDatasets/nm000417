@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "KU Leuven Video-EEG: Natural Single-Shot Video Watching EEG",
-  "description": "This dataset contains 64-channel EEG and 4 EOG recordings (BioSemi, 2048 Hz) from 19 participants watching 13 muted single-shot YouTube videos of dancing, miming, acrobatics, or magic (63 min total). Nine participants also watched a 24-minute muted Mr. Bean excerpt. It supports research on temporal correlations between natural video content and EEG signals. This is a neural-only BIDS release, and the third-party stimulus videos and derived video features have been omitted.",
-  "methods_description": "EEG was recorded with a BioSemi system (64 EEG channels plus 4 EOG channels, 2048 Hz) while participants watched muted single-shot videos. Recordings were aligned to the first video frame via photodiode. They were converted from EEGLAB segments to BIDS BrainVision format, with one task per video.",
+  "description": "This dataset contains 64-channel EEG and 4 EOG channels recorded at 2048 Hz with a BioSemi system from 19 participants watching 13 muted single-shot YouTube videos (dancing, miming, acrobatics, magic; 63 minutes total). Nine participants also watched a 24-minute muted Mr. Bean excerpt. It supports research on temporal correlations between natural video content and EEG signals. This is a neural-only BIDS conversion of the Zenodo release, with third-party stimulus videos and derived video features omitted.",
+  "methods_description": "EEG was recorded with a BioSemi system (64 EEG channels plus 4 EOG channels, 2048 Hz) while participants watched muted videos. EEGLAB segments were aligned to the first video frame via photodiode and converted to BIDS BrainVision format, with one task per video.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -66,13 +66,18 @@
       "term": "video watching"
     },
     {
-      "term": "naturalistic stimuli"
+      "term": "natural stimuli"
+    },
+    {
+      "term": "Electrooculography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004585"
     },
     {
       "term": "visual perception"
     },
     {
-      "term": "encoding-decoding"
+      "term": "single-shot videos"
     }
   ],
   "related_identifiers": [
@@ -84,7 +89,7 @@
     {
       "identifier": "10.1088/1741-2552/ad2333",
       "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000417",
@@ -113,5 +118,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "b8f97f1b53616192b08b7e40fe3fbd3f0c641b9d94517e5af1e382ca559b0e3c"
+  "source_hash": "2036656b3f04695ba85878410a3c5d833130349cc207ac148fa31eaff3545b35"
 }
