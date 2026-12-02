@@ -12,7 +12,7 @@
   "SourceDatasets": [
     {
       "URL": "https://zenodo.org/records/10512414",
-      "DOI": "doi:10.5281/zenodo.10512414"
+      "DOI": "10.5281/zenodo.10512414"
     }
   ],
   "HowToAcknowledge": "Cite the source dataset(s) in SourceDatasets.",
@@ -30,5 +30,5 @@
     "https://doi.org/10.1088/1741-2552/ad2333",
     "https://doi.org/10.5281/zenodo.10512414"
   ],
-  "Version": "1.0.3"
+  "Version": "1.0.4"
 }

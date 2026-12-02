@@ -6,6 +6,11 @@ Neural-only open BIDS release; third-party copyrighted stimulus videos (`stimuli
 
 64-channel EEG plus 4 EOG channels (BioSemi, 2048 Hz) from 19 participants watching 13 muted single-shot YouTube videos (dancing, miming, acrobatics, or magic; 63 min total), plus a 24-minute muted *Mr. Bean* excerpt for 9 participants.
 
+
+## Citation and contact
+
+Yuanyuan Yao, Axel Stebner, Tinne Tuytelaars, Simon Geirnaert, Alexander Bertrand. "KU Leuven Video-EEG: Natural Single-Shot Video Watching EEG". https://zenodo.org/records/10512414. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source & Paper
 
 - **Primary paper:** Yao, Y., Stebner, A., Tuytelaars, T., Geirnaert, S., & Bertrand, A. (2024). Identifying temporal correlations between natural single-shot videos and EEG signals. *Journal of Neural Engineering*, 21(1), 016018. DOI: [10.1088/1741-2552/ad2333](https://doi.org/10.1088/1741-2552/ad2333)
@@ -21,3 +26,12 @@ Neural-only open BIDS release; third-party copyrighted stimulus videos (`stimuli
 ## License
 
 - **License:** CC-BY-4.0 (matching the upstream Zenodo 10512414 neural data deposit). Please cite the primary paper and source deposit listed in `dataset_description.json`.
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: The study was approved by the KU Leuven Social and Societal Ethics Committee, and before participating, all participants provided their informed consent by signing a consent form. (Yao et al. 2024, J. Neural Eng.).
+
+## At a glance
+
+- 19 participant(s); task(s): 01Dance1, 03Acrob1, 04Magic1, 05Dance2, 06Mime2, 07Acrob2, 08Magic2, 09Dance3, 12Magic3, 13Dance4, 14Mime3, 15Dance5, 16Mime6, MrBean (conversion is signal-identical; details in Conversion below).
