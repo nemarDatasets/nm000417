@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Video-EEG Encoding-Decoding Dataset KU Leuven",
-  "description": "This dataset contains 64-channel EEG and 4 EOG channels recorded at 2048 Hz with a BioSemi system from 19 participants watching 13 muted single-shot YouTube videos (dancing, miming, acrobatics, magic; 63 minutes total). Nine participants also watched a 24-minute muted Mr. Bean excerpt. It supports research on temporal correlations between natural video content and EEG signals. This is a neural-only BIDS conversion of the Zenodo release, with third-party stimulus videos and derived video features omitted.",
-  "methods_description": "EEG was recorded with a BioSemi system (64 EEG channels plus 4 EOG channels, 2048 Hz) while participants watched muted videos. EEGLAB segments were aligned to the first video frame via photodiode and converted to BIDS BrainVision format, with one task per video.",
+  "description": "This dataset contains 64-channel EEG and 4 EOG recordings (BioSemi, 2048 Hz) from 19 participants who watched 13 muted single-shot YouTube videos showing dancing, miming, acrobatics, or magic (63 minutes in total). Nine participants also watched a 24-minute muted Mr. Bean excerpt. It supports encoding and decoding analyses of temporal correlations between natural video and EEG. This is a neural-only BIDS conversion of the Zenodo release, with third-party stimulus videos and derived video features omitted.",
+  "methods_description": "EEG was recorded with a BioSemi system (64 EEG channels plus 4 EOG channels, 2048 Hz) while participants watched muted videos. Recordings were aligned to the first video frame using a photodiode. The released EEGLAB segments were converted to BIDS BrainVision format with one task per video.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -63,21 +63,19 @@
       "term": "EEG"
     },
     {
-      "term": "video watching"
+      "term": "Electroencephalography"
     },
     {
-      "term": "natural stimuli"
+      "term": "video stimuli"
     },
     {
-      "term": "Electrooculography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004585"
+      "term": "natural video"
     },
     {
-      "term": "visual perception"
+      "term": "encoding-decoding"
     },
     {
-      "term": "single-shot videos"
+      "term": "temporal correlation"
     }
   ],
   "related_identifiers": [
@@ -118,5 +116,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "2036656b3f04695ba85878410a3c5d833130349cc207ac148fa31eaff3545b35"
+  "source_hash": "8472720f9a660736fd721992982c6eb50644ca8c2d59a3f9b56091b8739c3a89"
 }
