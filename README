@@ -1,4 +1,4 @@
-# KU Leuven Video-EEG: Natural Single-Shot Video Watching EEG
+# Video-EEG Encoding-Decoding Dataset KU Leuven
 
 Neural-only open BIDS release; third-party copyrighted stimulus videos (`stimuli/*.mp4`/`*.avi`) and derived video features (`derivatives/video-features/`) were removed prior to public release on NEMAR.
 
@@ -9,7 +9,7 @@ Neural-only open BIDS release; third-party copyrighted stimulus videos (`stimuli
 
 ## Citation and contact
 
-Yuanyuan Yao, Axel Stebner, Tinne Tuytelaars, Simon Geirnaert, Alexander Bertrand. "KU Leuven Video-EEG: Natural Single-Shot Video Watching EEG". https://zenodo.org/records/10512414. This deposit is a signal-identical BIDS conversion of that release.
+Yuanyuan Yao, Axel Stebner, Tinne Tuytelaars, Simon Geirnaert, Alexander Bertrand. "Video-EEG Encoding-Decoding Dataset KU Leuven". https://zenodo.org/records/10512414. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Source & Paper
 

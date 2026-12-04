@@ -1,3 +1,6 @@
+1.0.6 2026-12-04
+  - Align dataset Name and README citation title with upstream Zenodo 10.5281/zenodo.10512414 ('Video-EEG Encoding-Decoding Dataset KU Leuven').
+
 1.0.5 2026-12-02
   - repaired false no-licence boilerplate in README for open SPDX licence.
   - removed dangling Conversion section pointer from README At a glance.
