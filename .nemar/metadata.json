@@ -6,6 +6,24 @@
   "methods_description": "EEG was recorded with a BioSemi system (64 EEG channels, 4 EOG channels, 2048 Hz) while participants watched muted videos. Recordings were aligned to the first video frame using a photodiode. The released EEGLAB segments were converted to BIDS BrainVision format, with one task per video.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "sizes": [
+    "46.1 GB (541 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "source_hash": "86d34c3bc0d3c997b9baecddc19ce1d356308ee7752bf20136f76a7affcca9fa",
   "authors": {
     "Yuanyuan Yao": {
       "orcid": "0000-0002-4307-8137",
@@ -101,23 +119,5 @@
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
     }
-  ],
-  "resource_type_general": "Dataset",
-  "resource_type_specific": "EEG Dataset",
-  "modalities": [
-    "eeg"
-  ],
-  "sizes": [
-    "46.08 GB (541 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".json",
-    ".md",
-    ".tsv",
-    ".vhdr",
-    ".vmrk",
-    ".yml"
-  ],
-  "source_hash": "86d34c3bc0d3c997b9baecddc19ce1d356308ee7752bf20136f76a7affcca9fa"
+  ]
 }
